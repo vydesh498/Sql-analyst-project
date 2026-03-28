@@ -1,1 +1,0 @@
-# Sql-analyst-project
